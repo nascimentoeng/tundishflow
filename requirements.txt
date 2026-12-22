@@ -1,0 +1,4 @@
+# Dependência externa da interface web (app_nicegui.py)
+# Compatível com NiceGUI 3.x e 4.x (NiceGUI 4.x requer Python 3.11+).
+# O motor CLI (vazao_veio_cli_v2.py) utiliza apenas a biblioteca padrão do Python.
+nicegui>=3.0.0,<5.0.0
